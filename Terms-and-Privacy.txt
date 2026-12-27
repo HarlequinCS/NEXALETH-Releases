@@ -1,0 +1,109 @@
+v6-f395a5a781f72d68
+
+NEXALETH V6.0 Preview · Terms and Conditions
+ChendAwan Ventures · Malaysia · Effective 27 December 2026
+
+1. Permission to use the software
+ChendAwan Ventures permits you to install and use this unsigned Windows preview for private evaluation and authorized network diagnostics. If you act for an organization, you must have authority to accept these terms for it. Third-party software remains subject to its own licences.
+
+2. Before you monitor
+Use only systems, networks and files you own or have explicit permission to analyze. Establish a lawful basis, give required notices and obtain required permissions before collection, import, monitoring or disclosure. Accepting these terms does not authorize you to monitor another person. Unauthorized interception, surveillance, harassment and other unlawful uses are prohibited.
+
+3. Your responsibilities
+Limit collection and retention to what you need. Protect credentials, recordings, backups and exports. Check who will receive information before sharing it or using an external AI provider. You are responsible for your configuration, provider charges you authorize and actions you take with the software.
+
+4. Results and risks
+This preview can miss events, misidentify devices, produce false alarms or lose data. Verify results independently before acting, particularly before blocking access or making decisions about people. Keep independent backups.
+
+5. Responsibility for harm
+You are responsible for harm caused by your own unauthorized use, misuse or unlawful disclosure. To the extent permitted by law, ChendAwan Ventures and its contributors are not responsible for losses to the extent caused by those actions. Nothing here excludes or limits liability for negligence, mandatory consumer guarantees, or rights and remedies that applicable law protects.
+
+6. Choice and changes
+Decline to leave the workspace locked. You may stop using NEXALETH at any time. Stop any background monitoring separately. Revised terms require fresh acceptance before use. The Privacy Policy explains how to manage retained records.
+
+NEXALETH V6.0 Preview · Privacy Policy
+ChendAwan Ventures · Malaysia · Effective 27 December 2026
+
+Your choices. You can use sample data without providing your network traffic. Live monitoring, gateways, sensors, active checks and external AI are optional. Without the relevant inputs those features cannot run. Acceptance does not switch them on or give consent for other people. The person or organization deciding why and how to monitor must inform affected people and handle requests about their data.
+
+What it reads. NEXALETH analyzes authorized traffic on this computer and explains findings. Inputs can include IP and MAC addresses, ports, timestamps, byte counts, DNS names, device names that hosts announce, interface configuration, Wi-Fi network names and signal, local application names and file locations, sensor signatures, lease records, labels and analyst notes. Packets can contain private content.
+
+What stays by default. The active session is held in memory together with a packet index on disk. Imported files are indexed where they are. Uploaded files are copied. Session copies are deleted on replacement, clearing or shutdown, and leftovers from a crash at the next start. Standard live capture keeps metadata only. A separately authorized deep capture keeps packet bytes for the active session. Original files, exports, downloads, print jobs, browser records and backups are separate and stay until you delete them.
+
+Capture library. If you choose to keep a capture, its index, connection summaries and DNS names stay until the expiry you select or until you delete it. The library, monitoring history, device labels, Wi-Fi readings and gateway records including observed radio associations are readable files in your Windows profile. They are unencrypted by default. The optional Windows EFS setup can protect the local library. Back up the recovery key separately before enabling it. Use device encryption and restrict access to your account.
+
+Continuous monitoring. Off until you choose an adapter, limits and confirm authorization. A separate process then records connection summaries, DNS names and gaps. It also keeps the first 128 bytes of each packet, which can include some content, within the quota and days you set. Full packets are kept only if you allow them. By default it stops when the window closes. If you allow background monitoring it continues after closing the window until you stop it or sign out. A separately installed Windows scheduled task can resume authorized background monitoring after sign-out. Optional Flight Recorder rules save up to 50 incident summaries including application names and can prioritize existing packet segments for 24 hours within quota. Scheduled reports keep up to 12 local summaries. Clear these in Automation. Defaults keep packet bytes for up to 7 days and 5 GB, and summaries for 30 days. Pinned captures are kept until you unpin or delete them. Expired records are removed while monitoring or the app is running, so they can remain longer if neither runs.
+
+Applications. If application matching is on, NEXALETH regularly reads the Windows connection tables and records which local program owned a connection, with its file location and start time, for 30 days. It reads no program content. Optional computer activity recording stores CPU, memory, disk and adapter statistics locally. Saved investigation filters can include application names and addresses. Remove saved filters in the investigation view.
+
+Devices and Wi-Fi. Labels and merge decisions are kept until you change them. While the app is open it saves one Wi-Fi signal reading per minute with the network name for 30 days. This sends no traffic.
+
+Gateways. Optional. You enter a private gateway address and read-only credentials. Credentials are stored in Windows Credential Manager. The app reads interface counters, client names and addresses at intervals while open and keeps them for 30 days. An optional receiver accepts flow records from the exporter address you enter. Disconnecting removes the credentials and everything that gateway reported.
+
+Active checks. Gateway latency, connection and DNS timing checks send packets only after you allow each one. They reach the gateway, resolver or host you name. Passive views send nothing.
+
+Cases and archives. Cases, saved summaries, workspace archives and rolling recordings are encrypted with Windows account protection. Titles, notes and history are inside the encrypted case. Save, expiry and update times are readable. Cases stay until you delete them. Summaries are limited to the latest 100. Archives keep flow metadata, addresses, labels and incident reviews for 1, 7 or 30 days. Rolling recordings are limited to 1, 4 or 12 clips and expire after 24 hours, cleaned on access or hourly in an accepted session. Detailed case exports contain identifiers and, if selected, packets. Redacted exports leave out packets, identifiers and private notes. Free text you mark for sharing is included, so review it.
+
+Sensors. Approved sensor data travels over the tunnel you configure. Records last up to 24 hours or 1,000 events per sensor and are removed on revocation. Optional router collection reads lease names and addresses.
+
+AI. Off by default and never required. Assistant questions are answered locally unless you choose otherwise. Local AI receives selected words from your question through Ollama, which may log them. Choose your own provider and model in Settings. External analysis requires your approval for each request. Test connection sends only a fixed JSON check after confirmation and may incur charges outside the analysis budget. The assistant sends filtered topic words. The analyst sends aggregate measurements, cause names with their status, and stand-ins such as Device 1. It does not send addresses, host names, application names, sites, dates, notes or packets. The key that explains the stand-ins stays on this computer. Your selected provider or custom endpoint receives the key for authentication and may route requests to other providers. It also receives your connection and account information, may process requests abroad under its own terms and may charge you. Even aggregate measurements can reveal activity. Answers and usage counts are held in memory for the session. An answer you add to a case is stored in that case. Keys saved in Settings are held in Windows Credential Manager for this Windows account. Provider, endpoint and model settings are stored in the local profile. Never put secrets in these fields. Remove saved keys in Settings. A manually configured NEXALETH/DeepSeek credential is separate and is used as the default when no connection is saved. Remove that credential in Windows Credential Manager to disconnect it.
+
+The publisher. The app sends no analytics or captures to the publisher. Other optional features: desktop notifications show a finding count, a lease comparison reads router host names locally, and interface monitoring keeps up to 3,600 counter samples in memory. Acceptance is held in memory for this session. Declining prevents access.
+
+Your control. Clear the session under Settings. Delete captures and stop monitoring under Captures, records under History, cases under Cases, and gateways under Gateways. Removing the program does not remove your data. Exports and screenshots can disclose identifiers. Ask the person operating a monitored network about records they control.
+
+Requests and complaints. For access, correction, restrictions on use or disclosure, withdrawal of consent where applicable, or a complaint, contact the operator holding your records. For privacy requests or complaints to ChendAwan Ventures, email chendawan25@gmail.com. Describe your request and include only the details needed for a reply. We use your email address and message to handle the request. Our email provider, Google, processes this correspondence and may process it outside Malaysia. We keep correspondence only as long as needed to resolve the request and meet legal obligations. Do not post packet data, API keys or personal information in a public issue. Stopping future collection does not erase earlier records.
+
+NEXALETH V6.0 Preview · Terma dan Syarat
+ChendAwan Ventures · Malaysia · Berkuat kuasa pada 27 Disember 2026
+
+1. Kebenaran menggunakan perisian
+ChendAwan Ventures membenarkan anda memasang dan menggunakan versi pratonton Windows tanpa tandatangan digital ini untuk penilaian persendirian dan diagnostik rangkaian yang dibenarkan. Jika anda mewakili organisasi, anda mesti diberi kuasa untuk menerima terma ini bagi pihaknya. Perisian pihak ketiga tertakluk pada lesen masing-masing.
+
+2. Sebelum memantau
+Analisis hanya sistem, rangkaian dan fail milik anda atau yang anda mendapat kebenaran nyata untuk menganalisisnya. Pastikan terdapat asas yang sah, berikan notis dan dapatkan kebenaran yang diperlukan sebelum mengumpul, mengimport, memantau atau mendedahkan data. Penerimaan terma ini tidak memberi kuasa untuk memantau orang lain. Pemintasan atau pengawasan tanpa kebenaran, gangguan dan penggunaan lain yang menyalahi undang-undang dilarang.
+
+3. Tanggungjawab anda
+Hadkan pengumpulan dan tempoh penyimpanan mengikut keperluan. Lindungi kelayakan akses, rakaman, sandaran dan fail eksport. Semak penerima sebelum berkongsi maklumat atau menggunakan penyedia AI luar. Anda bertanggungjawab atas tetapan anda, caj penyedia yang anda benarkan dan tindakan anda semasa menggunakan perisian ini.
+
+4. Hasil dan risiko
+Versi ini mungkin terlepas kejadian, tersilap mengenal pasti peranti, memberi amaran palsu atau kehilangan data. Sahkan hasil secara bebas sebelum bertindak, terutamanya sebelum menyekat akses atau membuat keputusan tentang seseorang. Simpan salinan sandaran berasingan.
+
+5. Tanggungjawab terhadap kemudaratan
+Anda bertanggungjawab atas kemudaratan akibat penggunaan tanpa kebenaran, penyalahgunaan atau pendedahan yang menyalahi undang-undang oleh anda sendiri. Setakat yang dibenarkan oleh undang-undang, ChendAwan Ventures dan penyumbangnya tidak bertanggungjawab bagi bahagian kerugian yang berpunca daripada tindakan tersebut. Tiada terma yang mengecualikan atau mengehadkan liabiliti atas kecuaian, gerenti pengguna mandatori, atau hak dan remedi yang dilindungi undang-undang.
+
+6. Pilihan dan perubahan
+Jika anda menolak, ruang kerja kekal terkunci. Anda boleh berhenti menggunakan NEXALETH pada bila-bila masa. Hentikan pemantauan latar belakang secara berasingan. Terma yang dipinda perlu diterima semula sebelum penggunaan. Dasar Privasi menerangkan cara mengurus rekod yang disimpan.
+
+NEXALETH V6.0 Preview · Dasar Privasi
+ChendAwan Ventures · Malaysia · Berkuat kuasa pada 27 Disember 2026
+
+Pilihan anda. Anda boleh menggunakan data contoh tanpa memberikan trafik rangkaian anda. Pemantauan langsung, get laluan, penderia, ujian aktif dan AI luar adalah pilihan. Ciri tersebut memerlukan input berkaitan untuk berfungsi. Penerimaan dasar ini tidak mengaktifkannya atau memberikan persetujuan bagi pihak orang lain. Individu atau organisasi yang menentukan tujuan dan cara pemantauan mesti memaklumkan orang yang terlibat serta mengurus permintaan tentang data mereka.
+
+Data dan tujuan. NEXALETH menganalisis trafik yang dibenarkan pada komputer ini dan menerangkan hasilnya. Sumber termasuk paket, fail import, Windows, penghala, penderia dan maklumat yang anda masukkan. Data boleh merangkumi alamat IP dan MAC, port, masa, jumlah bait, nama DNS dan peranti, tetapan antara muka, nama serta isyarat Wi-Fi, nama dan lokasi aplikasi, tandatangan penderia, rekod pajakan, label dan nota. Paket boleh mengandungi maklumat peribadi.
+
+Sesi. Sesi aktif disimpan dalam memori dan indeks paket pada cakera. Fail import diindeks di lokasi asal. Fail yang dimuat naik disalin. Salinan sesi dipadam apabila diganti, dikosongkan atau ditutup. Baki selepas kegagalan dipadam pada permulaan seterusnya. Tangkapan langsung biasa hanya menyimpan metadata. Tangkapan terperinci memerlukan kebenaran berasingan dan menyimpan bait paket sepanjang sesi. Fail asal, eksport, muat turun, cetakan, rekod pelayar dan sandaran kekal sehingga anda memadamnya.
+
+Pustaka. Indeks, ringkasan sambungan dan nama DNS bagi tangkapan yang disimpan kekal sehingga tamat tempoh pilihan anda atau dipadam. Pustaka, sejarah pemantauan, label peranti, bacaan Wi-Fi dan rekod get laluan termasuk sambungan radio disimpan dalam profil Windows tanpa penyulitan secara lalai. Anda boleh menggunakan Windows EFS untuk pustaka. Sandarkan kunci pemulihan secara berasingan terlebih dahulu. Gunakan penyulitan peranti dan hadkan akses akaun.
+
+Pemantauan berterusan. Dimatikan sehingga anda memilih penyesuai dan had serta mengesahkan kebenaran. Proses berasingan merekod ringkasan sambungan, nama DNS, jurang dan 128 bait pertama setiap paket yang mungkin mengandungi kandungan peribadi, mengikut kuota dan tempoh pilihan anda. Paket penuh memerlukan kebenaran tambahan. Pemantauan biasanya berhenti apabila tetingkap ditutup. Jika dibenarkan, pemantauan latar belakang berjalan sehingga anda menghentikannya atau log keluar. Tugas Windows berjadual yang dipasang berasingan boleh menyambungnya selepas log keluar.
+
+Penyimpanan. Flight Recorder boleh menyimpan sehingga 50 ringkasan insiden termasuk nama aplikasi dan mengutamakan segmen sedia ada selama 24 jam dalam kuota. Laporan berjadual menyimpan sehingga 12 ringkasan tempatan. Kosongkan rekod ini dalam Automation. Had lalai ialah 7 hari dan 5 GB bagi bait paket serta 30 hari bagi ringkasan. Tangkapan yang disemat kekal sehingga sematan dibuang atau tangkapan dipadam. Pembersihan hanya berjalan semasa pemantauan atau aplikasi aktif, jadi rekod mungkin kekal lebih lama.
+
+Aplikasi dan peranti. Jika pemadanan aplikasi diaktifkan, jadual sambungan Windows dibaca berkala untuk merekod program, lokasi fail dan masa mula selama 30 hari tanpa membaca kandungan program. Rakaman aktiviti komputer pilihan menyimpan statistik CPU, memori, cakera dan penyesuai secara tempatan. Penapis tersimpan mungkin mengandungi nama aplikasi dan alamat. Padam penapis dalam paparan siasatan. Label dan keputusan penggabungan kekal sehingga diubah. Semasa aplikasi dibuka, nama rangkaian dan isyarat Wi-Fi direkod sekali seminit selama 30 hari tanpa menghantar trafik.
+
+Get laluan dan ujian. Anda boleh memberikan alamat get laluan persendirian dan kelayakan baca sahaja yang disimpan dalam Windows Credential Manager. Semasa aplikasi dibuka, kaunter antara muka, nama dan alamat klien dibaca berkala dan disimpan selama 30 hari. Penerima pilihan menerima rekod aliran daripada alamat pengeksport pilihan anda. Memutuskan sambungan memadam kelayakan dan semua laporan get laluan itu. Ujian kependaman, sambungan dan DNS hanya menghantar paket setelah setiap ujian dibenarkan, kepada get laluan, pelayan DNS atau hos pilihan anda. Paparan pasif tidak menghantar paket.
+
+Kes dan arkib. Kes, ringkasan tersimpan, arkib ruang kerja dan rakaman bergilir disulitkan melalui perlindungan akaun Windows. Tajuk, nota dan sejarah kes disulitkan tetapi masa simpanan, luput dan kemas kini boleh dibaca. Kes kekal sehingga dipadam. Hanya 100 ringkasan terkini disimpan. Arkib menyimpan metadata aliran, alamat, label dan ulasan insiden selama 1, 7 atau 30 hari. Rakaman bergilir dihadkan kepada 1, 4 atau 12 klip dan luput selepas 24 jam. Pembersihan berlaku semasa akses atau setiap jam dalam sesi yang diterima. Eksport terperinci mengandungi pengecam dan paket jika dipilih. Eksport tersunting mengecualikan paket, pengecam dan nota peribadi tetapi mengandungi teks yang ditandakan untuk perkongsian. Semak sebelum berkongsi.
+
+Penderia. Data penderia diluluskan melalui terowong yang anda tetapkan. Had ialah 24 jam atau 1,000 kejadian setiap penderia. Rekod dipadam apabila kebenaran ditarik balik. Pengumpulan pilihan membaca nama dan alamat pajakan penghala secara tempatan.
+
+AI. AI dimatikan secara lalai dan tidak wajib. Soalan dijawab secara tempatan melainkan anda memilih sebaliknya. Ollama boleh merekod perkataan terpilih. Pilih penyedia dan model dalam Settings. Setiap permintaan analisis luar memerlukan kelulusan anda. Ujian sambungan menghantar semakan JSON tetap selepas pengesahan dan mungkin dikenakan caj di luar bajet analisis. Pembantu menghantar perkataan topik yang ditapis. Penganalisis menghantar ukuran agregat, nama serta status punca dan nama samaran seperti Device 1. Alamat, nama hos, aplikasi, laman, tarikh, nota dan paket tidak dihantar dalam analisis. Pemetaan nama samaran kekal tempatan.
+
+Penyedia pilihan atau titik akhir tersuai menerima kunci untuk pengesahan serta maklumat sambungan dan akaun. Permintaan mungkin disalurkan kepada penyedia lain, diproses di luar negara mengikut terma mereka dan dikenakan caj. Ukuran agregat juga boleh mendedahkan aktiviti. Jawapan dan kiraan penggunaan disimpan dalam memori sepanjang sesi. Jawapan yang dimasukkan ke dalam kes disimpan bersama kes. Kunci tersimpan berada dalam Windows Credential Manager bagi akaun ini. Tetapan penyedia, titik akhir dan model disimpan dalam profil tempatan. Jangan masukkan rahsia dalam medan ini. Padam kunci melalui Settings. Kelayakan NEXALETH/DeepSeek yang ditetapkan secara manual digunakan jika tiada sambungan tersimpan. Padam kelayakan itu melalui Windows Credential Manager untuk memutuskannya.
+
+Penerbit. Aplikasi tidak menghantar analitik atau tangkapan kepada penerbit. Pemberitahuan pilihan menunjukkan bilangan penemuan. Perbandingan pajakan membaca nama hos penghala secara tempatan. Pemantauan antara muka menyimpan sehingga 3,600 sampel kaunter dalam memori. Penerimaan disimpan dalam memori sepanjang sesi. Penolakan menghalang akses.
+
+Kawalan anda. Kosongkan sesi melalui Settings. Padam tangkapan dan hentikan pemantauan melalui Captures. Urus rekod melalui History, kes melalui Cases dan get laluan melalui Gateways. Menyahpasang aplikasi tidak memadam data anda. Eksport dan tangkapan skrin boleh mendedahkan pengecam.
+
+Permintaan dan aduan. Untuk akses, pembetulan, had penggunaan atau pendedahan, penarikan persetujuan jika berkenaan atau aduan, hubungi pengendali yang menyimpan rekod anda. Untuk permintaan atau aduan privasi kepada ChendAwan Ventures, e-mel chendawan25@gmail.com. Jelaskan permintaan anda dan sertakan hanya maklumat yang diperlukan untuk balasan. Kami menggunakan alamat e-mel dan mesej anda untuk mengurus permintaan. Penyedia e-mel kami, Google, memproses surat-menyurat ini dan mungkin memprosesnya di luar Malaysia. Kami menyimpan surat-menyurat hanya selama yang diperlukan untuk menyelesaikan permintaan dan memenuhi kewajipan undang-undang. Jangan siarkan data paket, kunci API atau maklumat peribadi secara terbuka. Menghentikan pengumpulan tidak memadam rekod terdahulu.
