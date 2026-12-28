@@ -1,8 +1,8 @@
-# NEXALETH V6.0 Preview
+# NEXALETH V7.0 Preview
 
 Local network analysis for Windows from ChendAwan Ventures, Malaysia.
 
-**[Download the Windows x64 installer](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v6.0.0-preview.1/NEXALETH-6.0.0-preview.1-Windows-x64.msi)** | [SHA-256 checksum](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v6.0.0-preview.1/SHA256SUMS.txt) · [Release notes](https://github.com/HarlequinCS/NEXALETH-Releases/releases/tag/v6.0.0-preview.1)
+**[Download the Windows x64 installer](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v7.0.0-preview.1/NEXALETH-7.0.0-preview.1-Windows-x64.msi)** | [SHA-256 checksum](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v7.0.0-preview.1/SHA256SUMS.txt) · [Release notes](https://github.com/HarlequinCS/NEXALETH-Releases/releases/tag/v7.0.0-preview.1)
 
 This is an unsigned prerelease for private evaluation. Review the [Terms and Conditions and Privacy Policy in English and Bahasa Melayu](Terms-and-Privacy.txt) before downloading. Windows may warn that the publisher cannot be verified. Keep your security protections enabled. If your device requires signed software, wait for a signed release.
 
@@ -13,11 +13,11 @@ This is an unsigned prerelease for private evaluation. Review the [Terms and Con
 3. To check the file, run the following in PowerShell from the download folder. Compare the result with the checksum in the release notes before installing.
 
 ```powershell
-Get-FileHash .\NEXALETH-6.0.0-preview.1-Windows-x64.msi -Algorithm SHA256
+Get-FileHash .\NEXALETH-7.0.0-preview.1-Windows-x64.msi -Algorithm SHA256
 ```
 
-4. Run the installer for your Windows account. Open **NEXALETH V6.0 Preview** from Start, review both documents and choose whether to accept.
-5. Explore the sample in **Overview**, then open **Packets** to inspect a conversation. Existing NEXALETH profiles can contain saved history or monitoring preferences.
+4. Run the installer for your Windows account. Open **NEXALETH V7.0 Preview** from Start, review both documents and choose whether to accept.
+5. Open **Help > Explore an encrypted conversation** to try the sample. In **Traffic > Conversations**, inspect the timeline and connection details. Imported application records can contain sensitive data. Use only authorized records and remove them when finished. Back up saved data before switching versions. Existing NEXALETH profiles can contain saved history or monitoring preferences.
 
 ## Before collecting traffic
 
@@ -27,6 +27,6 @@ External AI is optional and uses your own provider account. Check the request pr
 
 ## Uninstall and privacy
 
-Stop background monitoring first. Remove NEXALETH V6.0 Preview in Windows Settings under Apps. Uninstalling leaves local records, saved credentials and exports intact. Use the app's controls to delete any records and credentials you no longer need before uninstalling.
+Stop background monitoring first. Remove NEXALETH V7.0 Preview in Windows Settings under Apps. Uninstalling leaves local records, saved credentials and exports intact. Use the app's controls to delete any records and credentials you no longer need before uninstalling.
 
 For privacy requests, contact **chendawan25@gmail.com**. Do not send private captures, passwords or API keys.
