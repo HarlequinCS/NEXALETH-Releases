@@ -2,7 +2,7 @@
 
 Local network analysis for Windows from ChendAwan Ventures, Malaysia.
 
-**[Download the Windows x64 installer](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v7.0.0-preview.1/NEXALETH-7.0.0-preview.1-Windows-x64.msi)** | [SHA-256 checksum](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v7.0.0-preview.1/SHA256SUMS.txt) · [Release notes](https://github.com/HarlequinCS/NEXALETH-Releases/releases/tag/v7.0.0-preview.1)
+**[Download the Windows x64 installer](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v7.0.0-preview.1/NEXALETH-7.0.0-preview.1-Setup-Windows-x64.msi)** | [SHA-256 checksum](https://github.com/HarlequinCS/NEXALETH-Releases/releases/download/v7.0.0-preview.1/SHA256SUMS.txt) · [Release notes](https://github.com/HarlequinCS/NEXALETH-Releases/releases/tag/v7.0.0-preview.1)
 
 This is an unsigned prerelease for private evaluation. Review the [Terms and Conditions and Privacy Policy in English and Bahasa Melayu](Terms-and-Privacy.txt) before downloading. Windows may warn that the publisher cannot be verified. Keep your security protections enabled. If your device requires signed software, wait for a signed release.
 
@@ -13,10 +13,10 @@ This is an unsigned prerelease for private evaluation. Review the [Terms and Con
 3. To check the file, run the following in PowerShell from the download folder. Compare the result with the checksum in the release notes before installing.
 
 ```powershell
-Get-FileHash .\NEXALETH-7.0.0-preview.1-Windows-x64.msi -Algorithm SHA256
+Get-FileHash .\NEXALETH-7.0.0-preview.1-Setup-Windows-x64.msi -Algorithm SHA256
 ```
 
-4. Run the installer for your Windows account. Open **NEXALETH V7.0 Preview** from Start, review both documents and choose whether to accept.
+4. If you installed the original V7 preview (MSI 7.0.1), close NEXALETH and uninstall V7 in Windows Settings before running this wizard (MSI 7.0.2). Run the wizard for your Windows account. Review the terms, choose whether to create a desktop shortcut, then confirm the summary and select Install. The Start menu shortcut is included. At Finish you can launch NEXALETH immediately. Open **NEXALETH V7.0 Preview** from Start, review both documents and choose whether to accept.
 5. Open **Help > Explore an encrypted conversation** to try the sample. In **Traffic > Conversations**, inspect the timeline and connection details. Imported application records can contain sensitive data. Use only authorized records and remove them when finished. Back up saved data before switching versions. Existing NEXALETH profiles can contain saved history or monitoring preferences.
 
 ## Before collecting traffic
