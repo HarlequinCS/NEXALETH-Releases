@@ -1,11 +1,11 @@
-﻿v7-3cf39a9db2efc1ad
+﻿v7-2054ec40d36d8554
 
-NEXALETH V7.0 Preview · Terms and Conditions
+NEXALETH 7.0 · Terms and Conditions
 Effective 28 December 2026
 Develop and make with love from Team ChendAwan Ventures
 
 1. Permission to use the software
-You may install and use this unsigned Windows preview for private evaluation and authorized network diagnostics. If you act for an organization, you must have authority to accept these terms for it. Third-party software remains subject to its own licences.
+You may install and use NEXALETH on Windows for authorized network diagnostics. This version has no digital signature. You choose to install and use it at your own responsibility, subject to section 5. If you act for an organization, you must have authority to accept these terms for it. Third-party software remains subject to its own licences.
 
 2. Before you monitor
 Use only systems, networks and files you own or have explicit permission to analyze. Establish a lawful basis, give required notices and obtain required permissions before collection, import, monitoring or disclosure. Accepting these terms does not authorize you to monitor another person. Unauthorized interception, surveillance, harassment and other unlawful uses are prohibited.
@@ -14,7 +14,7 @@ Use only systems, networks and files you own or have explicit permission to anal
 Limit collection and retention to what you need. Protect credentials, recordings, backups and exports. Check who will receive information before sharing it or using an external AI provider. You are responsible for your configuration, provider charges you authorize and actions you take with the software.
 
 4. Results and risks
-This preview can miss events, misidentify devices, produce false alarms or lose data. Verify results independently before acting, particularly before blocking access or making decisions about people. Keep independent backups.
+NEXALETH can miss events, misidentify devices, produce false alarms or lose data. Verify results independently before acting, particularly before blocking access or making decisions about people. Keep independent backups.
 
 5. Responsibility for harm
 You are responsible for harm caused by your own unauthorized use, misuse or unlawful disclosure. To the extent permitted by law, the people who develop and contribute to NEXALETH are not responsible for losses to the extent caused by those actions. Nothing here excludes or limits liability for negligence, mandatory consumer guarantees, or rights and remedies that applicable law protects.
@@ -22,7 +22,7 @@ You are responsible for harm caused by your own unauthorized use, misuse or unla
 6. Choice and changes
 Decline to leave the workspace locked. You may stop using NEXALETH at any time. Stop any background monitoring separately. Revised terms require fresh acceptance before use. The Privacy Policy explains how to manage retained records.
 
-NEXALETH V7.0 Preview · Privacy Policy
+NEXALETH 7.0 · Privacy Policy
 Effective 28 December 2026
 Develop and make with love from Team ChendAwan Ventures
 
@@ -36,7 +36,7 @@ Capture library. If you choose to keep a capture, its index, connection summarie
 
 Continuous monitoring. Off until you choose an adapter, limits and confirm authorization. A separate process then records connection summaries, DNS names and gaps. It also keeps the first 128 bytes of each packet, which can include some content, within the quota and days you set. Full packets are kept only if you allow them. By default it stops when the window closes. If you allow background monitoring it continues after closing the window until you stop it or sign out. A separately installed Windows scheduled task can resume authorized background monitoring after sign-out. Optional Flight Recorder rules save up to 50 incident summaries including application names and can prioritize existing packet segments for 24 hours within quota. Scheduled reports keep up to 12 local summaries. Clear these in Automation. Defaults keep packet bytes for up to 7 days and 5 GB, and summaries for 30 days. Pinned captures are kept until you unpin or delete them. Expired records are removed while monitoring or the app is running, so they can remain longer if neither runs.
 
-Application records. You can choose a diagnostic file you are authorized to use. The local preview may read program and machine names, process IDs, network addresses, ports, times, service names, request identifiers, HTTP methods, routes and response codes. Review it for secrets before opening it. Filtering can miss sensitive information. An unconfirmed preview expires after 10 minutes. After confirmation, NEXALETH compares the selected machine’s records with the capture. Route templates are kept only if you opt in. A match can be wrong. These imported records stay in memory until removed, the linked capture is replaced, deleted or expires, or the service closes. They are excluded from saved reports, exports and AI requests. Removing them does not delete your source file.
+Application records. You can choose a diagnostic file you are authorized to use. NEXALETH may read program and machine names, process IDs, network addresses, ports, times, service names, request identifiers, HTTP methods, routes and response codes. Review it for secrets before opening it. Filtering can miss sensitive information. An unconfirmed preview expires after 10 minutes. After confirmation, NEXALETH compares the selected machine’s records with the capture. Route templates are kept only if you opt in. A match can be wrong. These imported records stay in memory until removed, the linked capture is replaced, deleted or expires, or the service closes. They are excluded from saved reports, exports and AI requests. Removing them does not delete your source file.
 
 Applications. If application matching is on, NEXALETH regularly reads the Windows connection tables and records which local program owned a connection, with its file location and start time, for 30 days. It reads no program content. Optional computer activity recording stores CPU, memory, disk and adapter statistics locally. Saved investigation filters can include application names and addresses. Remove saved filters in the investigation view.
 
@@ -58,12 +58,12 @@ Your control. Clear the session under Settings. Delete captures and stop monitor
 
 Requests and complaints. For access, correction, restrictions on use or disclosure, withdrawal of consent where applicable, or a complaint, contact the operator holding your records. For privacy requests or complaints about the NEXALETH project itself, email chendawan25@gmail.com. Describe your request and include only the details needed for a reply. We use your email address and message to handle the request. Our email provider, Google, processes this correspondence and may process it outside Malaysia. We keep correspondence only as long as needed to resolve the request and meet legal obligations. Do not post packet data, API keys or personal information in a public issue. Stopping future collection does not erase earlier records.
 
-NEXALETH V7.0 Preview · Terma dan Syarat
+NEXALETH 7.0 · Terma dan Syarat
 Berkuat kuasa pada 28 Disember 2026
 Develop and make with love from Team ChendAwan Ventures
 
 1. Kebenaran menggunakan perisian
-Anda boleh memasang dan menggunakan versi pratonton Windows tanpa tandatangan digital ini untuk penilaian persendirian dan diagnostik rangkaian yang dibenarkan. Jika anda mewakili organisasi, anda mesti diberi kuasa untuk menerima terma ini bagi pihaknya. Perisian pihak ketiga tertakluk pada lesen masing-masing.
+Anda boleh memasang dan menggunakan NEXALETH pada Windows untuk diagnostik rangkaian yang dibenarkan. Versi ini tidak mempunyai tandatangan digital. Anda memilih untuk memasang dan menggunakannya atas tanggungjawab sendiri, tertakluk pada bahagian 5. Jika anda mewakili organisasi, anda mesti diberi kuasa untuk menerima terma ini bagi pihaknya. Perisian pihak ketiga tertakluk pada lesen masing-masing.
 
 2. Sebelum memantau
 Analisis hanya sistem, rangkaian dan fail milik anda atau yang anda mendapat kebenaran nyata untuk menganalisisnya. Pastikan terdapat asas yang sah, berikan notis dan dapatkan kebenaran yang diperlukan sebelum mengumpul, mengimport, memantau atau mendedahkan data. Penerimaan terma ini tidak memberi kuasa untuk memantau orang lain. Pemintasan atau pengawasan tanpa kebenaran, gangguan dan penggunaan lain yang menyalahi undang-undang dilarang.
@@ -80,7 +80,7 @@ Anda bertanggungjawab atas kemudaratan akibat penggunaan tanpa kebenaran, penyal
 6. Pilihan dan perubahan
 Jika anda menolak, ruang kerja kekal terkunci. Anda boleh berhenti menggunakan NEXALETH pada bila-bila masa. Hentikan pemantauan latar belakang secara berasingan. Terma yang dipinda perlu diterima semula sebelum penggunaan. Dasar Privasi menerangkan cara mengurus rekod yang disimpan.
 
-NEXALETH V7.0 Preview · Dasar Privasi
+NEXALETH 7.0 · Dasar Privasi
 Berkuat kuasa pada 28 Disember 2026
 Develop and make with love from Team ChendAwan Ventures
 
@@ -96,7 +96,7 @@ Pemantauan berterusan. Dimatikan sehingga anda memilih penyesuai dan had serta m
 
 Penyimpanan. Flight Recorder boleh menyimpan sehingga 50 ringkasan insiden termasuk nama aplikasi dan mengutamakan segmen sedia ada selama 24 jam dalam kuota. Laporan berjadual menyimpan sehingga 12 ringkasan tempatan. Kosongkan rekod ini dalam Automation. Had lalai ialah 7 hari dan 5 GB bagi bait paket serta 30 hari bagi ringkasan. Tangkapan yang disemat kekal sehingga sematan dibuang atau tangkapan dipadam. Pembersihan hanya berjalan semasa pemantauan atau aplikasi aktif, jadi rekod mungkin kekal lebih lama.
 
-Rekod aplikasi. Anda boleh memilih fail diagnostik yang anda dibenarkan gunakan. Pratonton tempatan boleh membaca nama program dan komputer, ID proses, alamat rangkaian, port, masa, nama perkhidmatan, pengecam permintaan, kaedah HTTP, laluan dan kod respons. Semak fail sebelum membukanya kerana penapisan mungkin terlepas maklumat sensitif. Pratonton yang belum disahkan luput selepas 10 minit. Selepas pengesahan, NEXALETH membandingkan rekod komputer yang dipilih dengan rakaman. Templat laluan disimpan hanya jika anda memilihnya. Padanan boleh tersilap. Rekod import ini kekal dalam memori sehingga anda mengalih keluarnya, rakaman yang dipautkan diganti, dipadam atau luput, atau perkhidmatan ditutup. Rekod ini tidak disertakan dalam laporan yang disimpan, eksport atau permintaan AI. Mengalih keluar rekod tidak memadam fail asal anda.
+Rekod aplikasi. Anda boleh memilih fail diagnostik yang anda dibenarkan gunakan. NEXALETH boleh membaca nama program dan komputer, ID proses, alamat rangkaian, port, masa, nama perkhidmatan, pengecam permintaan, kaedah HTTP, laluan dan kod respons. Semak fail sebelum membukanya kerana penapisan mungkin terlepas maklumat sensitif. Pratonton yang belum disahkan luput selepas 10 minit. Selepas pengesahan, NEXALETH membandingkan rekod komputer yang dipilih dengan rakaman. Templat laluan disimpan hanya jika anda memilihnya. Padanan boleh tersilap. Rekod import ini kekal dalam memori sehingga anda mengalih keluarnya, rakaman yang dipautkan diganti, dipadam atau luput, atau perkhidmatan ditutup. Rekod ini tidak disertakan dalam laporan yang disimpan, eksport atau permintaan AI. Mengalih keluar rekod tidak memadam fail asal anda.
 
 Aplikasi dan peranti. Jika pemadanan aplikasi diaktifkan, jadual sambungan Windows dibaca berkala untuk merekod program, lokasi fail dan masa mula selama 30 hari tanpa membaca kandungan program. Rakaman aktiviti komputer pilihan menyimpan statistik CPU, memori, cakera dan penyesuai secara tempatan. Penapis tersimpan mungkin mengandungi nama aplikasi dan alamat. Padam penapis dalam paparan siasatan. Label dan keputusan penggabungan kekal sehingga diubah. Semasa aplikasi dibuka, nama rangkaian dan isyarat Wi-Fi direkod sekali seminit selama 30 hari tanpa menghantar trafik.
 
