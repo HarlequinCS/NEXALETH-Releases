@@ -1,6 +1,6 @@
-﻿v7-2054ec40d36d8554
+﻿v7-45281c9ccfa4564d
 
-NEXALETH 7.0 · Terms and Conditions
+NEXALETH 7.1 · Terms and Conditions
 Effective 28 December 2026
 Develop and make with love from Team ChendAwan Ventures
 
@@ -22,7 +22,7 @@ You are responsible for harm caused by your own unauthorized use, misuse or unla
 6. Choice and changes
 Decline to leave the workspace locked. You may stop using NEXALETH at any time. Stop any background monitoring separately. Revised terms require fresh acceptance before use. The Privacy Policy explains how to manage retained records.
 
-NEXALETH 7.0 · Privacy Policy
+NEXALETH 7.1 · Privacy Policy
 Effective 28 December 2026
 Develop and make with love from Team ChendAwan Ventures
 
@@ -35,6 +35,8 @@ What stays by default. The active session is held in memory together with a pack
 Capture library. If you choose to keep a capture, its index, connection summaries and DNS names stay until the expiry you select or until you delete it. The library, monitoring history, device labels, Wi-Fi readings and gateway records including observed radio associations are readable files in your Windows profile. They are unencrypted by default. The optional Windows EFS setup can protect the local library. Back up the recovery key separately before enabling it. Use device encryption and restrict access to your account.
 
 Continuous monitoring. Off until you choose an adapter, limits and confirm authorization. A separate process then records connection summaries, DNS names and gaps. It also keeps the first 128 bytes of each packet, which can include some content, within the quota and days you set. Full packets are kept only if you allow them. By default it stops when the window closes. If you allow background monitoring it continues after closing the window until you stop it or sign out. A separately installed Windows scheduled task can resume authorized background monitoring after sign-out. Optional Flight Recorder rules save up to 50 incident summaries including application names and can prioritize existing packet segments for 24 hours within quota. Scheduled reports keep up to 12 local summaries. Clear these in Automation. Defaults keep packet bytes for up to 7 days and 5 GB, and summaries for 30 days. Pinned captures are kept until you unpin or delete them. Expired records are removed while monitoring or the app is running, so they can remain longer if neither runs.
+
+Export Center. Manual files can include network addresses, approximate location, application names and reconstructed message text if you choose these details. Masking may miss secrets. Scheduled files contain redacted metrics only and are written to the local NEXALETH Exports folder. Exports are not encrypted by the app. They remain until you delete them.
 
 Application records. You can choose a diagnostic file you are authorized to use. NEXALETH may read program and machine names, process IDs, network addresses, ports, times, service names, request identifiers, HTTP methods, routes and response codes. Review it for secrets before opening it. Filtering can miss sensitive information. An unconfirmed preview expires after 10 minutes. After confirmation, NEXALETH compares the selected machine’s records with the capture. Route templates are kept only if you opt in. A match can be wrong. These imported records stay in memory until removed, the linked capture is replaced, deleted or expires, or the service closes. They are excluded from saved reports, exports and AI requests. Removing them does not delete your source file.
 
@@ -58,7 +60,7 @@ Your control. Clear the session under Settings. Delete captures and stop monitor
 
 Requests and complaints. For access, correction, restrictions on use or disclosure, withdrawal of consent where applicable, or a complaint, contact the operator holding your records. For privacy requests or complaints about the NEXALETH project itself, email chendawan25@gmail.com. Describe your request and include only the details needed for a reply. We use your email address and message to handle the request. Our email provider, Google, processes this correspondence and may process it outside Malaysia. We keep correspondence only as long as needed to resolve the request and meet legal obligations. Do not post packet data, API keys or personal information in a public issue. Stopping future collection does not erase earlier records.
 
-NEXALETH 7.0 · Terma dan Syarat
+NEXALETH 7.1 · Terma dan Syarat
 Berkuat kuasa pada 28 Disember 2026
 Develop and make with love from Team ChendAwan Ventures
 
@@ -80,7 +82,7 @@ Anda bertanggungjawab atas kemudaratan akibat penggunaan tanpa kebenaran, penyal
 6. Pilihan dan perubahan
 Jika anda menolak, ruang kerja kekal terkunci. Anda boleh berhenti menggunakan NEXALETH pada bila-bila masa. Hentikan pemantauan latar belakang secara berasingan. Terma yang dipinda perlu diterima semula sebelum penggunaan. Dasar Privasi menerangkan cara mengurus rekod yang disimpan.
 
-NEXALETH 7.0 · Dasar Privasi
+NEXALETH 7.1 · Dasar Privasi
 Berkuat kuasa pada 28 Disember 2026
 Develop and make with love from Team ChendAwan Ventures
 
@@ -95,6 +97,8 @@ Pustaka. Indeks, ringkasan sambungan dan nama DNS bagi tangkapan yang disimpan k
 Pemantauan berterusan. Dimatikan sehingga anda memilih penyesuai dan had serta mengesahkan kebenaran. Proses berasingan merekod ringkasan sambungan, nama DNS, jurang dan 128 bait pertama setiap paket yang mungkin mengandungi kandungan peribadi, mengikut kuota dan tempoh pilihan anda. Paket penuh memerlukan kebenaran tambahan. Pemantauan biasanya berhenti apabila tetingkap ditutup. Jika dibenarkan, pemantauan latar belakang berjalan sehingga anda menghentikannya atau log keluar. Tugas Windows berjadual yang dipasang berasingan boleh menyambungnya selepas log keluar.
 
 Penyimpanan. Flight Recorder boleh menyimpan sehingga 50 ringkasan insiden termasuk nama aplikasi dan mengutamakan segmen sedia ada selama 24 jam dalam kuota. Laporan berjadual menyimpan sehingga 12 ringkasan tempatan. Kosongkan rekod ini dalam Automation. Had lalai ialah 7 hari dan 5 GB bagi bait paket serta 30 hari bagi ringkasan. Tangkapan yang disemat kekal sehingga sematan dibuang atau tangkapan dipadam. Pembersihan hanya berjalan semasa pemantauan atau aplikasi aktif, jadi rekod mungkin kekal lebih lama.
+
+Pusat eksport. Fail manual boleh mengandungi alamat rangkaian, anggaran lokasi, nama aplikasi dan teks mesej yang dibina semula jika anda memilih butiran ini. Penyamaran mungkin tidak menyembunyikan semua rahsia. Fail berjadual hanya mengandungi metrik yang telah ditapis dan disimpan dalam folder Exports NEXALETH setempat. Aplikasi tidak menyulitkan fail eksport. Fail kekal sehingga anda memadamkannya.
 
 Rekod aplikasi. Anda boleh memilih fail diagnostik yang anda dibenarkan gunakan. NEXALETH boleh membaca nama program dan komputer, ID proses, alamat rangkaian, port, masa, nama perkhidmatan, pengecam permintaan, kaedah HTTP, laluan dan kod respons. Semak fail sebelum membukanya kerana penapisan mungkin terlepas maklumat sensitif. Pratonton yang belum disahkan luput selepas 10 minit. Selepas pengesahan, NEXALETH membandingkan rekod komputer yang dipilih dengan rakaman. Templat laluan disimpan hanya jika anda memilihnya. Padanan boleh tersilap. Rekod import ini kekal dalam memori sehingga anda mengalih keluarnya, rakaman yang dipautkan diganti, dipadam atau luput, atau perkhidmatan ditutup. Rekod ini tidak disertakan dalam laporan yang disimpan, eksport atau permintaan AI. Mengalih keluar rekod tidak memadam fail asal anda.
 
